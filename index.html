@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>WraithGang — GunMax SkyMine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="brand" href="#home">Wraith<span>Gang</span><i>.</i></a>
+
+  <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#members">Members</a>
+    <a href="#history">History</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+
+  <a href="#members" class="nav-cta">Our Team ↗</a>
+  <button id="adminOpen" class="admin-link">ADMIN</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow"><span></span> GUNMAX NETWORK / SKY MINE</div>
+    <h1>Built different.<br><span>United as one.</span></h1>
+    <p>We are WraithGang. A team built on loyalty, ambition and domination inside SkyMine.</p>
+    <div class="hero-actions">
+      <a href="#members" class="primary-btn">Meet the team ↗</a>
+      <a href="#about" class="secondary-btn">Discover us</a>
+    </div>
+    <div class="hero-meta">
+      <span>MINECRAFT</span><span>·</span><span>SKYMINE</span><span>·</span><span>GUNMAX</span>
+    </div>
+  </div>
+  <div class="hero-mark">W<span>.</span></div>
+  <div class="hero-bottom">EST. WRAITHGANG <span>01 — THE BEGINNING</span></div>
+</section>
+
+<section class="intro section" id="about">
+  <div class="section-label">01 / WHO WE ARE</div>
+  <div class="intro-content">
+    <h2>More than a gang.<br><span>A statement.</span></h2>
+    <p>WraithGang is a Minecraft gang competing in SkyMine on GunMax. We believe in teamwork, trust and pushing beyond limits. Every member has a place. Every battle becomes part of our story.</p>
+  </div>
+</section>
+
+<section class="stats section">
+  <div class="section-label">02 / OUR NUMBERS</div>
+  <div class="stats-grid">
+    <div class="stat"><strong id="memberCount">0</strong><span>MEMBERS</span></div>
+    <div class="stat"><strong id="totalKills">0</strong><span>TOTAL KILLS</span></div>
+    <div class="stat"><strong id="totalDeaths">0</strong><span>TOTAL DEATHS</span></div>
+  </div>
+</section>
+
+<section class="section members-section" id="members">
+  <div class="section-heading">
+    <div><div class="section-label">03 / THE PEOPLE</div><h2>Meet the <span>members.</span></h2></div>
+    <p>The people behind the name.</p>
+  </div>
+  <div id="membersList" class="members-grid">
+    <p class="loading">Loading members...</p>
+  </div>
+</section>
+
+<section class="section history-section" id="history">
+  <div class="section-heading">
+    <div><div class="section-label">04 / OUR JOURNEY</div><h2>History in <span>motion.</span></h2></div>
+    <p>Every moment leaves a mark.</p>
+  </div>
+  <div id="historyList" class="history-list">
+    <p class="loading">Loading history...</p>
+  </div>
+</section>
+
+<section class="section gallery-section" id="gallery">
+  <div class="section-heading">
+    <div><div class="section-label">05 / THE ARCHIVE</div><h2>Captured <span>moments.</span></h2></div>
+    <p>A collection of our memories.</p>
+  </div>
+  <div id="galleryList" class="gallery-grid">
+    <p class="loading">Loading gallery...</p>
+  </div>
+</section>
+
+<section class="join-section">
+  <div class="section-label">WRAITHGANG / GUNMAX</div>
+  <h2>The story is<br><span>still being written.</span></h2>
+  <a href="#home" class="primary-btn">Back to top ↑</a>
+</section>
+</main>
+
+<footer class="footer">
+  <a class="brand" href="#home">Wraith<span>Gang</span><i>.</i></a>
+  <p>Independent. United. Unstoppable.</p>
+  <span>© 2026 WRAITHGANG</span>
+</footer>
+
+<div class="modal" id="adminModal">
+  <div class="modal-box">
+    <button id="adminClose" class="modal-close">×</button>
+    <div class="section-label">WRAITHGANG / CONTROL PANEL</div>
+    <h2>Admin <span>access.</span></h2>
+
+    <div id="loginForm">
+      <label>Email</label>
+      <input id="email" type="email" placeholder="Admin email">
+      <label>Password</label>
+      <input id="password" type="password" placeholder="Password">
+      <button id="loginButton" class="primary-btn">Sign in ↗</button>
+    </div>
+
+    <div id="dashboard" class="hidden">
+      <h3>Add member</h3>
+      <input id="username" placeholder="Player username">
+      <input id="rank" placeholder="Rank" value="Member">
+      <input id="kills" type="number" placeholder="Kills" value="0">
+      <input id="deaths" type="number" placeholder="Deaths" value="0">
+      <button id="addMember" class="primary-btn">Add member</button>
+      <div id="adminMembers"></div>
+
+      <hr>
+      <h3>Gallery upload</h3>
+      <input id="imageFile" type="file" accept="image/*" multiple>
+      <button id="uploadImage" class="primary-btn">Upload images</button>
+      <p id="uploadProgress"></p>
+
+      <hr>
+      <h3>Add history event</h3>
+      <input id="historyTitle" placeholder="Event title">
+      <select id="historyCategory">
+        <option>Event</option><option>Battle</option>
+        <option>Achievement</option><option>Announcement</option>
+      </select>
+      <input id="historyDate" type="date">
+      <textarea id="historyDescription" placeholder="Description"></textarea>
+      <input id="historyImage" type="file" accept="image/*">
+      <button id="addHistory" class="primary-btn">Add history</button>
+      <div id="adminHistory"></div>
+
+      <button id="logoutButton" class="secondary-btn">Logout</button>
+    </div>
+    <p id="message"></p>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
